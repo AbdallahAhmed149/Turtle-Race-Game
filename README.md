@@ -39,7 +39,6 @@ The `Turtle_Race.exe` was created using PyInstaller. To build it yourself:
 
 ## Files 📂
 - `Turtle_Race.py`: The main Python script for the game.
-- `Turtle_Race.spec`: PyInstaller specification file to generate the executable.
 
 ## Requirements 🖥️
 - For the `.py` file: Python 3.x with the `turtle` and `random` modules (included in standard Python).
